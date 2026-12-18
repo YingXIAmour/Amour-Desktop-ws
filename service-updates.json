@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-18",
+  "services": {
+    "account": {
+      "version": "1.0.0",
+      "download": "https://github.com/YingXIAmour/Amour-Desktop-ws/releases/latest/download/account-service.zip",
+      "notes": "账号服务更新说明：填写修复内容与变更点。",
+      "publishedAt": "2026-12-18"
+    },
+    "dglab": {
+      "version": "1.0.0",
+      "download": "https://github.com/YingXIAmour/Amour-Desktop-ws/releases/latest/download/dglab-control.zip",
+      "notes": "郊狼控制系统更新说明。",
+      "publishedAt": "2026-12-18"
+    }
+  }
+}
